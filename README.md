@@ -326,6 +326,8 @@ The code is released under the MIT license (`LICENSE`).
 
 When you use this code, please cite the article: "Stromal thioredoxin reductase 1, T-cell-rich stroma and survival in
 lung squamous cell carcinoma" (citation to be added on publication). The code is at https://github.com/ArturMez/stromal-trxr1-nsclc.
+Zenodo archives it under the DOI https://doi.org/10.5281/zenodo.24583617, which covers all versions. Version 1.0.0 has
+its own DOI, https://doi.org/10.5281/zenodo.24583618.
 `CITATION.cff` gives the citation of the code in machine-readable form, and `CHANGELOG.md` lists the versions.
 
 Contact: the corresponding author, Alfonso Martín-Bernabé, Department of Oncology-Pathology, Karolinska Institutet,
