@@ -2,7 +2,7 @@
 
 ## 1.0.1
 
-- Same analysis code as 1.0.0. From this version on, Zenodo archives every version through its GitHub integration.
+- Same analysis code as 1.0.0. From this version on, Zenodo archives every version through its GitHub integration (all versions: DOI 10.5281/zenodo.24785185).
 
 ## 1.0.0
 

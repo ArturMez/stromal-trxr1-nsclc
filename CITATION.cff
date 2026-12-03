@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below."
 type: software
 title: "Stromal thioredoxin reductase 1, T-cell-rich stroma and survival in lung squamous cell carcinoma"
 version: 1.0.1
+doi: 10.5281/zenodo.24785185
 date-released: 2026-12-03
 license: MIT
 repository-code: "https://github.com/ArturMez/stromal-trxr1-nsclc"
