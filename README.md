@@ -2,8 +2,7 @@
 
 ## 1. What this is
 
-This repository holds the analysis code of the article "Stromal thioredoxin reductase 1, T-cell-rich stroma and
-survival in lung squamous cell carcinoma". The code computes every number, table and figure panel of the article
+This repository holds the analysis code of the article "Thioredoxin reductase 1 in lung cancer stroma: spatial niches and survival". The code computes every number, table and figure panel of the article
 from three sources: the image-analysis exports of multiplex immunofluorescence on tissue microarrays of two Swedish
 NSCLC cohorts, the clinical tables of those cohorts, and public single-cell RNA data that the code assembles into an
 atlas of fibroblasts, myeloid cells, T and NK cells and cancer cells.
@@ -324,8 +323,7 @@ informed consent.
 
 The code is released under the MIT license (`LICENSE`).
 
-When you use this code, please cite the article: "Stromal thioredoxin reductase 1, T-cell-rich stroma and survival in
-lung squamous cell carcinoma" (citation to be added on publication). The code is at https://github.com/ArturMez/stromal-trxr1-nsclc.
+When you use this code, please cite the article: "Thioredoxin reductase 1 in lung cancer stroma: spatial niches and survival" (citation to be added on publication). The code is at https://github.com/ArturMez/stromal-trxr1-nsclc.
 Zenodo archives every version under the DOI https://doi.org/10.5281/zenodo.24785185.
 `CITATION.cff` gives the citation of the code in machine-readable form, and `CHANGELOG.md` lists the versions.
 

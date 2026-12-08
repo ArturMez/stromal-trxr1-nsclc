@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "Stromal thioredoxin reductase 1, T-cell-rich stroma and survival in lung squamous cell carcinoma"
-version: 1.0.1
+title: "Thioredoxin reductase 1 in lung cancer stroma: spatial niches and survival"
+version: 1.0.2
 doi: 10.5281/zenodo.24785185
-date-released: 2026-12-03
+date-released: 2026-12-08
 license: MIT
 repository-code: "https://github.com/ArturMez/stromal-trxr1-nsclc"
 authors:
